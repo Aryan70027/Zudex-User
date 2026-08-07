@@ -28,10 +28,15 @@ migrate_working_dir/
 **/ios/Flutter/.last_build_id
 .dart_tool/
 .flutter-plugins-dependencies
+.firebase/
 .pub-cache/
 .pub/
 /build/
 /coverage/
+
+# Firebase app credentials
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
 
 # Symbolication related
 app.*.symbols
