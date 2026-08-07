@@ -1,0 +1,40 @@
+{
+  "firestore": {
+    "indexes": "firestore.indexes.json"
+  },
+  "hosting": {
+    "site": "zudex-76d12",
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "zudex-76d12",
+          "appId": "1:944139132672:android:702f7daa9fca7a6534dde5",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "zudex-76d12",
+          "configurations": {
+            "android": "1:944139132672:android:702f7daa9fca7a6534dde5",
+            "ios": "1:944139132672:ios:3766e6e8cf8993e73434dde5"
+          }
+        }
+      }
+    }
+  }
+}
